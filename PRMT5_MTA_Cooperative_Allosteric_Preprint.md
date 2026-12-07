@@ -3,6 +3,8 @@
 **Author:** Jacob M. Bailey (Independent Researcher)  
 **ORCID:** 0009-0000-6433-5772  
 **Correspondence:** jacob.michael.bailey@gmail.com  
+**Repository:** [https://github.com/jmbailey-bio/PRMT5-MTA-Cooperative-Allosteric](https://github.com/jmbailey-bio/PRMT5-MTA-Cooperative-Allosteric)  
+**Zenodo Archive DOI:** [10.5281/zenodo.24941980](https://doi.org/10.5281/zenodo.24941980)  
 **Date:** December 7, 2026  
 
 ---
@@ -255,7 +257,7 @@ Across 15 human PRMT5:MEP50 crystal structures spanning six industry discovery p
 
 ## Data & Code Availability
 
-All empirical datasets, portable Python analysis scripts, figure generation code, and PDF typesetting scripts are archived with zero hardcoded local paths in the accompanying GitHub repository (`jmbailey-bio/PRMT5-MTA-Cooperative-Allosteric`):
+All empirical datasets, portable Python analysis scripts, figure generation code, and PDF typesetting scripts are archived with zero hardcoded local paths in the accompanying GitHub repository (`jmbailey-bio/PRMT5-MTA-Cooperative-Allosteric`) and permanently minted on Zenodo at DOI [10.5281/zenodo.24941980](https://doi.org/10.5281/zenodo.24941980):
 
 - `pdb_prmt5_mta_sasa.py` → `prmt5_sasa_summary.csv`, `prmt5_pocket_contacts.csv`, `prmt5_clinvar_3d.csv`, `prmt5_forensics_audit.json`
 - `validate_prmt5_analogs_rdkit.py` → `prmt5_benchmarks_rdkit.csv`, `prmt5_analogs_rdkit.csv`, `prmt5_rdkit_3d_audit.json`

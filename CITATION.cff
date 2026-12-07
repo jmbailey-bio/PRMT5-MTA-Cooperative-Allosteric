@@ -11,6 +11,7 @@ authors:
 date-released: "2026-12-07"
 version: "1.0.0"
 license: MIT
+doi: 10.5281/zenodo.24941980
 repository-code: "https://github.com/jmbailey-bio/PRMT5-MTA-Cooperative-Allosteric"
 keywords:
   - PRMT5

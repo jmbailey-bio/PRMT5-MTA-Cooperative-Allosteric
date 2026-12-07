@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, code, or preprint, please cite it as below."
+title: "Structural Determinants of MTA-Cooperative PRMT5 Inhibition, Translational Clinical Trajectory, and Brain-Penetrant Analog Design"
+type: software
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: jacob.michael.bailey@gmail.com
+    affiliation: Independent Researcher
+date-released: "2026-12-07"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/jmbailey-bio/PRMT5-MTA-Cooperative-Allosteric"
+keywords:
+  - PRMT5
+  - MTAP deletion
+  - 5'-methylthioadenosine
+  - MTA-cooperative inhibitor
+  - structural biology
+  - CNS-MPO
+  - pharmacovigilance
+  - FAERS

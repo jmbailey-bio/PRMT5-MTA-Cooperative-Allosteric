@@ -1,0 +1,335 @@
+{
+  "n_structures_total": 15,
+  "n_inhibitor_complexes": 14,
+  "n_mta_cooperative": 12,
+  "n_sam_cooperative": 2,
+  "n_holo_reference": 1,
+  "shared_ca_full_count": 613,
+  "shared_ca_full_range": "14-637",
+  "shared_ca_catalytic_count": 341,
+  "shared_ca_catalytic_range": "297-637",
+  "sasa_probe_radius_A": 1.4,
+  "sasa_grid_primary": 160,
+  "sasa_grid_convergence": 960,
+  "sasa_160_vs_960_max_abs_diff_A2": 16.827,
+  "sasa_160_vs_960_mean_abs_diff_A2": 4.488,
+  "sasa_160_vs_960_max_rel_diff_pct": 3.07,
+  "sasa_160_vs_960_max_rel_diff_pdb": "9MGQ",
+  "sfg_non_adenosine_tail9_atoms": [
+    "CD",
+    "NE",
+    "CG",
+    "CB",
+    "CA",
+    "N",
+    "C",
+    "O",
+    "OXT"
+  ],
+  "sfg_homocysteine_tail7_atoms": [
+    "CG",
+    "CB",
+    "CA",
+    "N",
+    "C",
+    "O",
+    "OXT"
+  ],
+  "sfg_transferable_methyl_mimic_atom": "NE",
+  "mta_cs_to_sfg_cg_7s1p_range_A": [
+    0.62,
+    1.26
+  ],
+  "mta_cs_to_sfg_cg_7s1p_median_A": 0.88,
+  "mta_cs_to_sfg_cg_9mgq_range_A": [
+    0.78,
+    1.54
+  ],
+  "mta_cs_to_sfg_cg_9mgq_median_A": 1.02,
+  "mta_cs_to_sfg_cg_per_pdb": {
+    "9YD6": {
+      "mechanism": "MTA-cooperative",
+      "d_mta_cs_7s1p_sfg_cg_A": 0.84,
+      "d_mta_cs_9mgq_sfg_cg_A": 0.99
+    },
+    "9T43": {
+      "mechanism": "MTA-cooperative",
+      "d_mta_cs_7s1p_sfg_cg_A": 1.26,
+      "d_mta_cs_9mgq_sfg_cg_A": 1.54
+    },
+    "9ZL4": {
+      "mechanism": "MTA-cooperative",
+      "d_mta_cs_7s1p_sfg_cg_A": 0.69,
+      "d_mta_cs_9mgq_sfg_cg_A": 0.95
+    },
+    "9ZL3": {
+      "mechanism": "MTA-cooperative",
+      "d_mta_cs_7s1p_sfg_cg_A": 0.62,
+      "d_mta_cs_9mgq_sfg_cg_A": 0.78
+    },
+    "9PXZ": {
+      "mechanism": "MTA-cooperative",
+      "d_mta_cs_7s1p_sfg_cg_A": 0.75,
+      "d_mta_cs_9mgq_sfg_cg_A": 1.05
+    },
+    "9PY0": {
+      "mechanism": "MTA-cooperative",
+      "d_mta_cs_7s1p_sfg_cg_A": 0.89,
+      "d_mta_cs_9mgq_sfg_cg_A": 1.08
+    },
+    "9N3R": {
+      "mechanism": "MTA-cooperative",
+      "d_mta_cs_7s1p_sfg_cg_A": 0.71,
+      "d_mta_cs_9mgq_sfg_cg_A": 0.84
+    },
+    "8VEY": {
+      "mechanism": "MTA-cooperative",
+      "d_mta_cs_7s1p_sfg_cg_A": 0.86,
+      "d_mta_cs_9mgq_sfg_cg_A": 0.93
+    },
+    "9C10": {
+      "mechanism": "MTA-cooperative",
+      "d_mta_cs_7s1p_sfg_cg_A": 1.26,
+      "d_mta_cs_9mgq_sfg_cg_A": 1.13
+    },
+    "9MRE": {
+      "mechanism": "MTA-cooperative",
+      "d_mta_cs_7s1p_sfg_cg_A": 1.08,
+      "d_mta_cs_9mgq_sfg_cg_A": 1.19
+    },
+    "7S1S": {
+      "mechanism": "MTA-cooperative",
+      "d_mta_cs_7s1p_sfg_cg_A": 0.99,
+      "d_mta_cs_9mgq_sfg_cg_A": 0.94
+    },
+    "9EYX": {
+      "mechanism": "MTA-cooperative",
+      "d_mta_cs_7s1p_sfg_cg_A": 1.11,
+      "d_mta_cs_9mgq_sfg_cg_A": 1.35
+    },
+    "9MGL": {
+      "mechanism": "SAM-cooperative",
+      "d_mta_cs_7s1p_sfg_cg_A": 0.99,
+      "d_mta_cs_9mgq_sfg_cg_A": 1.23
+    }
+  },
+  "mta_cooperative_sfg_ne_7s1p_median_A": 2.47,
+  "mta_cooperative_sfg_ne_7s1p_range_A": [
+    1.51,
+    2.97
+  ],
+  "sam_cooperative_sfg_ne_7s1p_range_A": [
+    3.62,
+    3.65
+  ],
+  "mannwhitney_7s1p_sfg_ne_U": 0.0,
+  "mannwhitney_7s1p_sfg_ne_p": 0.010989,
+  "mta_cooperative_sfg_ne_9mgq_median_A": 2.25,
+  "mta_cooperative_sfg_ne_9mgq_range_A": [
+    1.32,
+    2.74
+  ],
+  "sam_cooperative_sfg_ne_9mgq_range_A": [
+    3.61,
+    3.74
+  ],
+  "mannwhitney_9mgq_sfg_ne_U": 0.0,
+  "mannwhitney_9mgq_sfg_ne_p": 0.010989,
+  "mta_cooperative_cof_direct_bsa_mean_A2": 35.73,
+  "mta_cooperative_cof_direct_bsa_range_A2": [
+    32.72,
+    42.58
+  ],
+  "mta_cooperative_prmt5_direct_bsa_range_A2": [
+    531.24,
+    651.34
+  ],
+  "sam_cooperative_cof_direct_bsa_range_A2": [
+    34.72,
+    51.18
+  ],
+  "asu_9n3r_symmetry_audit": {
+    "chain_A_total_bsa_A2": 585.4,
+    "chain_C_total_bsa_A2": 603.9,
+    "delta_total_bsa_A2": 18.5,
+    "chain_A_cof_direct_bsa_A2": 33.26,
+    "chain_C_cof_direct_bsa_A2": 33.19,
+    "delta_cof_direct_bsa_A2": -0.07
+  },
+  "zl4_secondary_ligand_audit": {
+    "site": "A1C4I B:401 (crystal-packing / peripheral MEP50 surface site, excluded from catalytic pocket metrics)",
+    "burial_on_mep50_A2": 355.89,
+    "burial_pct_on_mep50": 58.85,
+    "min_dist_to_prmt5_chainA_A": 13.06
+  },
+  "biological_assembly_heterooctamer_audit": {
+    "9YD6": {
+      "oligomeric_details": "octameric",
+      "oligomeric_count": 8,
+      "n_symmetry_operators": 4,
+      "min_dist_lig_to_symmetry_protomers_A": 13.27,
+      "lig_bsa_against_symmetry_protomers_A2": 0.0
+    },
+    "9ZL3": {
+      "oligomeric_details": "octameric",
+      "oligomeric_count": 8,
+      "n_symmetry_operators": 4,
+      "min_dist_lig_to_symmetry_protomers_A": 13.47,
+      "lig_bsa_against_symmetry_protomers_A2": 0.0
+    }
+  },
+  "paralog_alignment_method": "5-motif-anchored piecewise Gotoh affine-gap BLOSUM62 alignment (alpha-Y Gatekeeper/K333, Motif I, Post-I, Double-E E-X8-E, and FSW/THW/DHW/TCW substrate loop; tandem-duplicated PRMT7 and PRMT9 restricted to active N-terminal catalytic modules, verified against PDB 6NT2 [38-CA RMSD 1.16 A], 4C4A, and 6PDM).",
+  "paralog_alignments": {
+    "PRMT1": {
+      "uniprot": "Q99873",
+      "length": 371,
+      "active_cat_span": "40-371",
+      "blosum62_score": 121.5,
+      "aligned_prmt5_start": 290,
+      "aligned_prmt5_end": 637,
+      "aligned_non_gap_columns": 276,
+      "aligned_column_identity_pct": 28.6,
+      "full_cat_domain_identity_pct": 22.7
+    },
+    "PRMT2": {
+      "uniprot": "P55345",
+      "length": 433,
+      "active_cat_span": "90-433",
+      "blosum62_score": 162.0,
+      "aligned_prmt5_start": 290,
+      "aligned_prmt5_end": 637,
+      "aligned_non_gap_columns": 291,
+      "aligned_column_identity_pct": 31.3,
+      "full_cat_domain_identity_pct": 26.1
+    },
+    "PRMT3": {
+      "uniprot": "O60678",
+      "length": 531,
+      "active_cat_span": "208-531",
+      "blosum62_score": 125.5,
+      "aligned_prmt5_start": 290,
+      "aligned_prmt5_end": 637,
+      "aligned_non_gap_columns": 289,
+      "aligned_column_identity_pct": 28.0,
+      "full_cat_domain_identity_pct": 23.3
+    },
+    "CARM1": {
+      "uniprot": "Q86X55",
+      "length": 608,
+      "active_cat_span": "137-465",
+      "blosum62_score": 155.0,
+      "aligned_prmt5_start": 290,
+      "aligned_prmt5_end": 637,
+      "aligned_non_gap_columns": 278,
+      "aligned_column_identity_pct": 30.6,
+      "full_cat_domain_identity_pct": 24.4
+    },
+    "PRMT6": {
+      "uniprot": "Q96LA8",
+      "length": 375,
+      "active_cat_span": "35-375",
+      "blosum62_score": 108.5,
+      "aligned_prmt5_start": 290,
+      "aligned_prmt5_end": 637,
+      "aligned_non_gap_columns": 274,
+      "aligned_column_identity_pct": 28.8,
+      "full_cat_domain_identity_pct": 22.7
+    },
+    "PRMT7": {
+      "uniprot": "Q9NVM4",
+      "length": 692,
+      "active_cat_span": "1-355",
+      "blosum62_score": 64.0,
+      "aligned_prmt5_start": 290,
+      "aligned_prmt5_end": 637,
+      "aligned_non_gap_columns": 273,
+      "aligned_column_identity_pct": 28.2,
+      "full_cat_domain_identity_pct": 22.1
+    },
+    "PRMT8": {
+      "uniprot": "Q9NR22",
+      "length": 394,
+      "active_cat_span": "63-394",
+      "blosum62_score": 96.5,
+      "aligned_prmt5_start": 290,
+      "aligned_prmt5_end": 637,
+      "aligned_non_gap_columns": 281,
+      "aligned_column_identity_pct": 24.6,
+      "full_cat_domain_identity_pct": 19.8
+    },
+    "PRMT9": {
+      "uniprot": "Q6P2P2",
+      "length": 845,
+      "active_cat_span": "120-485",
+      "blosum62_score": 30.5,
+      "aligned_prmt5_start": 290,
+      "aligned_prmt5_end": 637,
+      "aligned_non_gap_columns": 265,
+      "aligned_column_identity_pct": 26.0,
+      "full_cat_domain_identity_pct": 19.8
+    }
+  },
+  "n_total_pocket_residues_ge1": 24,
+  "n_consensus_pocket_residues_ge7": 17,
+  "prmt5_unique_selectivity_anchors": [
+    "L312",
+    "V326",
+    "F327",
+    "K333",
+    "L437",
+    "S439",
+    "F577",
+    "S578",
+    "F580"
+  ],
+  "prmt5_unique_gap_free_motif_anchors": [
+    "V326",
+    "F327",
+    "K333",
+    "L437",
+    "S439",
+    "F577",
+    "S578",
+    "F580"
+  ],
+  "amg193_9c10_unique_anchors_le4A": [
+    "L312",
+    "F327",
+    "K333",
+    "L437",
+    "F577",
+    "S578",
+    "F580"
+  ],
+  "amg193_9c10_unique_gap_free_anchors_le4A": [
+    "F327",
+    "K333",
+    "L437",
+    "F577",
+    "S578",
+    "F580"
+  ],
+  "highly_conserved_catalytic_anchors_ge6_of_8": [
+    "E435",
+    "E444",
+    "W579"
+  ],
+  "clinvar_total_missense_canonical": 48,
+  "clinvar_modeled_in_9YD6": 45,
+  "prmt5_modeled_residues_9YD6": 625,
+  "prmt5_modeled_residues_within_5A_any_site": 45,
+  "clinvar_uniform_p_zero_within_5A": 0.0346,
+  "clinvar_within_8A_active_site": [
+    {
+      "variant": "V433I",
+      "significance": "Uncertain significance",
+      "d_9YD6_lig_A": 11.01,
+      "d_9ZL4_lig_A": 10.98,
+      "d_9T43_lig_A": 10.75,
+      "d_9MGL_lig_A": 12.03,
+      "d_9YD6_cof_A": 8.29,
+      "d_7S1P_cof_A": 6.92,
+      "min_dist_any_site_A": 6.92
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source": "Open Targets Platform v4 GraphQL (gnomAD geneticConstraint)",
+  "n_genes": 9,
+  "prmt5_loeuf": 0.275,
+  "prmt5_pli": 1,
+  "prmt5_mis_z": 4.831,
+  "wdr77_loeuf": 0.951,
+  "wdr77_pli": 0.0,
+  "mat2a_loeuf": 0.177,
+  "mat2a_pli": 1,
+  "mat2a_mis_z": 5.497,
+  "mtap_loeuf": 1.312,
+  "mtap_pli": 0.0,
+  "genes_highly_lof_constrained_loeuf_lt_035": [
+    "PRMT5",
+    "MAT2A",
+    "PRMT1",
+    "CARM1"
+  ]
+}

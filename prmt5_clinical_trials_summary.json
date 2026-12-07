@@ -1,0 +1,343 @@
+{
+  "total_interventional_prmt5_trials": 54,
+  "excluded_records_count": 6,
+  "mta_cooperative_trials": 43,
+  "mta_cooperative_oncology_trials": 38,
+  "mta_cooperative_hv_pk_trials": 5,
+  "mta_cooperative_active_trials": 41,
+  "mta_cooperative_active_pct": 95.3,
+  "mta_cooperative_total_enrollment": 6856,
+  "mta_cooperative_oncology_enrollment": 6639,
+  "mta_cooperative_phase2_3_trials": [
+    "NCT07063745",
+    "NCT07076121"
+  ],
+  "mta_cooperative_mtap_selected_onc_universal": 37,
+  "mta_cooperative_mtap_selected_onc_universal_pct": 97.4,
+  "mta_cooperative_mtap_selected_onc_including_conditional": 38,
+  "mta_cooperative_mtap_selected_onc_including_conditional_pct": 100.0,
+  "mta_cooperative_mtap_conditional_trials": [
+    "NCT06137144"
+  ],
+  "mta_cooperative_dedicated_cns_gbm_trials": [
+    {
+      "nct_id": "NCT06810544",
+      "agent": "TNG456",
+      "status": "RECRUITING",
+      "enrollment": 191
+    },
+    {
+      "nct_id": "NCT06883747",
+      "agent": "BMS-986504 / MRTX1719 (Navlimetostat)",
+      "status": "RECRUITING",
+      "enrollment": 12
+    },
+    {
+      "nct_id": "NCT07485049",
+      "agent": "BGB-58067",
+      "status": "RECRUITING",
+      "enrollment": 78
+    }
+  ],
+  "mta_cooperative_cns_gbm_trials": [
+    {
+      "nct_id": "NCT05094336",
+      "agent": "AMG 193 (Anvumetostat)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "enrollment": 329,
+      "dedicated": false
+    },
+    {
+      "nct_id": "NCT05275478",
+      "agent": "TNG908",
+      "status": "TERMINATED",
+      "enrollment": 110,
+      "dedicated": false
+    },
+    {
+      "nct_id": "NCT06188702",
+      "agent": "TNG462 (Vopimetostat)",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "enrollment": 61,
+      "dedicated": false
+    },
+    {
+      "nct_id": "NCT06810544",
+      "agent": "TNG456",
+      "status": "RECRUITING",
+      "enrollment": 191,
+      "dedicated": true
+    },
+    {
+      "nct_id": "NCT06883747",
+      "agent": "BMS-986504 / MRTX1719 (Navlimetostat)",
+      "status": "RECRUITING",
+      "enrollment": 12,
+      "dedicated": true
+    },
+    {
+      "nct_id": "NCT06914128",
+      "agent": "BAY 3713372",
+      "status": "RECRUITING",
+      "enrollment": 450,
+      "dedicated": false
+    },
+    {
+      "nct_id": "NCT07485049",
+      "agent": "BGB-58067",
+      "status": "RECRUITING",
+      "enrollment": 78,
+      "dedicated": true
+    },
+    {
+      "nct_id": "NCT07492680",
+      "agent": "BMS-986504 / MRTX1719 (Navlimetostat)",
+      "status": "RECRUITING",
+      "enrollment": 254,
+      "dedicated": false
+    }
+  ],
+  "mta_cooperative_combo_trials": 25,
+  "mta_cooperative_combo_class_counts": {
+    "Chemo/ADC": 14,
+    "ICI": 7,
+    "MAT2A": 4,
+    "KRAS/RAS(ON)": 7,
+    "Targeted (CDK4/6/PARP/TKI)": 4
+  },
+  "firstgen_trials": 11,
+  "firstgen_active_trials": 4,
+  "firstgen_active_pct": 36.4,
+  "firstgen_total_enrollment": 1238,
+  "firstgen_mtap_selected_onc": 0,
+  "firstgen_cns_gbm_trials": [
+    {
+      "nct_id": "NCT02783300",
+      "agent": "GSK3326595 (Pemrametostat)",
+      "status": "COMPLETED",
+      "enrollment": 297,
+      "dedicated": false
+    },
+    {
+      "nct_id": "NCT04089449",
+      "agent": "PRT811",
+      "status": "COMPLETED",
+      "enrollment": 86,
+      "dedicated": true
+    },
+    {
+      "nct_id": "NCT07751744",
+      "agent": "JBI-778",
+      "status": "NOT_YET_RECRUITING",
+      "enrollment": 113,
+      "dedicated": true
+    },
+    {
+      "nct_id": "NCT07755397",
+      "agent": "JBI-778",
+      "status": "RECRUITING",
+      "enrollment": 30,
+      "dedicated": true
+    }
+  ],
+  "firstgen_classification_notes": {
+    "JBI-778": "Classified as first-generation non-MTA-cooperative PRMT5 inhibitor (Jubilant Therapeutics SAM-competitive brain-penetrant PRMT5 inhibitor; NCT07751744 and NCT07755397 enroll without MTAP-deletion biomarker selection).",
+    "SCR-6920": "Classified as first-generation non-MTA-cooperative PRMT5 inhibitor (Simcere oral PRMT5 inhibitor; NCT05528055 enrolls unselected solid tumors and NHL without MTAP-deletion selection)."
+  },
+  "fisher_active_mta_vs_firstgen_or": 35.88,
+  "fisher_active_mta_vs_firstgen_p": 5.738e-05,
+  "fisher_mtap_selection_universal_p": 4.119e-10,
+  "fisher_mtap_selection_mta_vs_firstgen_p": 3.432e-11,
+  "by_agent": [
+    {
+      "agent": "BMS-986504 / MRTX1719 (Navlimetostat)",
+      "mechanism_class": "MTA-Cooperative",
+      "n_trials": 20,
+      "n_active": 20,
+      "n_completed_or_terminated": 0,
+      "total_enrollment": 2373,
+      "has_phase2_3": true,
+      "has_cns_gbm": true
+    },
+    {
+      "agent": "BGB-58067",
+      "mechanism_class": "MTA-Cooperative",
+      "n_trials": 4,
+      "n_active": 4,
+      "n_completed_or_terminated": 0,
+      "total_enrollment": 838,
+      "has_phase2_3": false,
+      "has_cns_gbm": true
+    },
+    {
+      "agent": "TNG462 (Vopimetostat)",
+      "mechanism_class": "MTA-Cooperative",
+      "n_trials": 5,
+      "n_active": 5,
+      "n_completed_or_terminated": 0,
+      "total_enrollment": 687,
+      "has_phase2_3": false,
+      "has_cns_gbm": true
+    },
+    {
+      "agent": "AMG 193 (Anvumetostat)",
+      "mechanism_class": "MTA-Cooperative",
+      "n_trials": 5,
+      "n_active": 4,
+      "n_completed_or_terminated": 1,
+      "total_enrollment": 612,
+      "has_phase2_3": false,
+      "has_cns_gbm": true
+    },
+    {
+      "agent": "IDE892",
+      "mechanism_class": "MTA-Cooperative",
+      "n_trials": 1,
+      "n_active": 1,
+      "n_completed_or_terminated": 0,
+      "total_enrollment": 570,
+      "has_phase2_3": false,
+      "has_cns_gbm": false
+    },
+    {
+      "agent": "AZD3470",
+      "mechanism_class": "MTA-Cooperative",
+      "n_trials": 2,
+      "n_active": 2,
+      "n_completed_or_terminated": 0,
+      "total_enrollment": 495,
+      "has_phase2_3": false,
+      "has_cns_gbm": false
+    },
+    {
+      "agent": "BAY 3713372",
+      "mechanism_class": "MTA-Cooperative",
+      "n_trials": 1,
+      "n_active": 1,
+      "n_completed_or_terminated": 0,
+      "total_enrollment": 450,
+      "has_phase2_3": false,
+      "has_cns_gbm": true
+    },
+    {
+      "agent": "GSK3326595 (Pemrametostat)",
+      "mechanism_class": "First-Gen SAM-Cooperative/Competitive",
+      "n_trials": 3,
+      "n_active": 0,
+      "n_completed_or_terminated": 3,
+      "total_enrollment": 367,
+      "has_phase2_3": false,
+      "has_cns_gbm": true
+    },
+    {
+      "agent": "ABSK131",
+      "mechanism_class": "MTA-Cooperative",
+      "n_trials": 1,
+      "n_active": 1,
+      "n_completed_or_terminated": 0,
+      "total_enrollment": 266,
+      "has_phase2_3": false,
+      "has_cns_gbm": false
+    },
+    {
+      "agent": "JNJ-64619178 (Onametostat)",
+      "mechanism_class": "First-Gen SAM-Cooperative/Competitive",
+      "n_trials": 2,
+      "n_active": 1,
+      "n_completed_or_terminated": 1,
+      "total_enrollment": 234,
+      "has_phase2_3": false,
+      "has_cns_gbm": false
+    },
+    {
+      "agent": "PRT543",
+      "mechanism_class": "First-Gen SAM-Cooperative/Competitive",
+      "n_trials": 1,
+      "n_active": 0,
+      "n_completed_or_terminated": 1,
+      "total_enrollment": 232,
+      "has_phase2_3": false,
+      "has_cns_gbm": false
+    },
+    {
+      "agent": "CTS3497",
+      "mechanism_class": "MTA-Cooperative",
+      "n_trials": 1,
+      "n_active": 1,
+      "n_completed_or_terminated": 0,
+      "total_enrollment": 224,
+      "has_phase2_3": false,
+      "has_cns_gbm": false
+    },
+    {
+      "agent": "TNG456",
+      "mechanism_class": "MTA-Cooperative",
+      "n_trials": 1,
+      "n_active": 1,
+      "n_completed_or_terminated": 0,
+      "total_enrollment": 191,
+      "has_phase2_3": false,
+      "has_cns_gbm": true
+    },
+    {
+      "agent": "JBI-778",
+      "mechanism_class": "First-Gen SAM-Cooperative/Competitive",
+      "n_trials": 2,
+      "n_active": 2,
+      "n_completed_or_terminated": 0,
+      "total_enrollment": 143,
+      "has_phase2_3": false,
+      "has_cns_gbm": true
+    },
+    {
+      "agent": "SCR-6920",
+      "mechanism_class": "First-Gen SAM-Cooperative/Competitive",
+      "n_trials": 1,
+      "n_active": 1,
+      "n_completed_or_terminated": 0,
+      "total_enrollment": 122,
+      "has_phase2_3": false,
+      "has_cns_gbm": false
+    },
+    {
+      "agent": "TNG908",
+      "mechanism_class": "MTA-Cooperative",
+      "n_trials": 1,
+      "n_active": 0,
+      "n_completed_or_terminated": 1,
+      "total_enrollment": 110,
+      "has_phase2_3": false,
+      "has_cns_gbm": true
+    },
+    {
+      "agent": "PRT811",
+      "mechanism_class": "First-Gen SAM-Cooperative/Competitive",
+      "n_trials": 1,
+      "n_active": 0,
+      "n_completed_or_terminated": 1,
+      "total_enrollment": 86,
+      "has_phase2_3": false,
+      "has_cns_gbm": true
+    },
+    {
+      "agent": "PF-06939999",
+      "mechanism_class": "First-Gen SAM-Cooperative/Competitive",
+      "n_trials": 1,
+      "n_active": 0,
+      "n_completed_or_terminated": 1,
+      "total_enrollment": 54,
+      "has_phase2_3": false,
+      "has_cns_gbm": false
+    },
+    {
+      "agent": "PEP08",
+      "mechanism_class": "MTA-Cooperative",
+      "n_trials": 1,
+      "n_active": 1,
+      "n_completed_or_terminated": 0,
+      "total_enrollment": 40,
+      "has_phase2_3": false,
+      "has_cns_gbm": false
+    }
+  ]
+}

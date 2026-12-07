@@ -1,0 +1,15 @@
+pdb_id,drug_name,lig_id,mechanism,cns_class,canonical_smiles,heavy_atoms,mw,clogp,clogd74_proxy,tpsa,hbd_lipinski,hbd_wager,hba,rot_bonds,fsp3,qed,pka_proxy,cns_mpo,pains_alerts,brenk_alerts,brenk_alert_names,stereocenters_cip
+9YD6,GTA182,A1CUT,MTA-cooperative,CNS-active,C[C@H](c1ccc(C(F)(F)F)cn1)N(C(=O)c1cc2c(cc1F)nc(N)c1cncn12)C1CC1,33,458.42,4.38,4.29,89.41,1,2,5,4,0.273,0.459,6.8,3.11,0,0,None,1:R
+9T43,AZD3470,A1JTI,MTA-cooperative,Peripheral,CC#CCN1CC[C@@]2(C1=O)c1ccc(F)cc1C(=O)N2Cc1cc2nc(N)c(F)cc2[nH]1,32,435.43,2.53,2.43,95.32,2,3,4,3,0.261,0.618,6.8,4.23,0,1,triple_bond,7:S
+9ZL4,TNG456,A1C4I,MTA-cooperative,CNS-active,C[C@H](c1ccc(C(F)(F)F)cc1)N(C)C(=O)C(=O)Nc1cnc(N)c2cn[nH]c12,29,406.37,2.72,2.62,117.0,3,4,5,3,0.222,0.578,6.8,3.46,0,1,diketo_group,1:R
+9ZL3,Tango Cpd 18,A1C37,MTA-cooperative,CNS-active,C[C@H](c1ccc(C(F)(F)F)cc1F)N(C)C(=O)C(=O)Nc1cnc(N)c2cn[nH]c12,30,424.36,2.86,2.76,117.0,3,4,5,3,0.222,0.442,6.8,3.26,0,1,diketo_group,1:R
+9PXZ,Gilead tertiary amide Cpd 6,A1CMW,MTA-cooperative,Discovery,C[C@H](c1ncccn1)N(Cc1ccc(C(F)(F)F)cn1)C(=O)c1ccc2nc(N)c3cnn(C)c3c2c1,37,506.49,4.31,4.21,115.71,1,2,7,5,0.2,0.378,6.8,1.99,0,0,None,1:R
+9PY0,Bis-acyl hydrazide Cpd 12,A1CMZ,MTA-cooperative,Discovery,CN(C(=O)C1CC1)N(Cc1ccc(C(F)(F)F)cn1)C(=O)c1ccc2nc(N)c3cnn(C)c3c2c1,36,497.48,3.54,3.45,110.24,1,2,6,4,0.292,0.432,6.8,2.85,0,1,Oxygen-nitrogen_single_bond,Achiral
+9N3R,TNG462,A1BV0,MTA-cooperative,Peripheral,CCc1cc(NC(=O)C(=O)N2C[C@@H](C)CC[C@@H]2c2ccc3sc(C4CCN(C)CC4)nc3c2)cnc1N,37,520.7,4.58,2.78,104.45,2,3,7,4,0.5,0.488,9.2,1.91,0,1,diketo_group,16:S;19:R
+8VEY,TNG908,A1AAV,MTA-cooperative,CNS-active,Cc1cc(NC(=O)C(=O)N2C[C@@H](C)CC[C@@H]2c2ccc3scnc3c2)cnc1N,29,409.52,3.52,3.42,101.21,2,3,6,2,0.333,0.631,6.8,3.47,0,1,diketo_group,15:S;18:R
+9C10,AMG 193,A1ATH,MTA-cooperative,Peripheral,Nc1nc2cnc(C(=O)N3CCOC[C@@H]3c3ccc(C(F)(F)F)cc3)cc2c2c1COC2,32,444.41,3.47,3.38,90.57,1,2,6,2,0.318,0.651,6.8,3.95,0,0,None,6:S
+9MRE,AM-9747,A1BQW,MTA-cooperative,Peripheral,Cc1cc2cc(C(=O)N(Cc3ccc(C(F)(F)F)cn3)[C@H](C)c3ncccn3)ccc2nc1N,34,466.47,4.73,4.64,97.89,1,2,6,5,0.208,0.457,6.8,2.61,0,0,None,26:R
+7S1S,MRTX1719 (BMS-986504),85K,MTA-cooperative,Peripheral,Cn1ncc(-c2ccc3c(=O)[nH]nc(CN)c3c2)c1-c1c(F)c(Cl)cc(OC2CC2)c1C#N,33,464.89,3.65,1.85,122.61,2,3,6,5,0.217,0.464,9.2,2.49,0,0,None,Achiral
+9EYX,AZ-PRMT5i-1 (Cpd 28),A1H73,MTA-cooperative,Peripheral,Nc1nc2cc(CN3C(=O)c4cc(F)ccc4[C@]34CCN(Cc3ccc(F)cc3)C4=O)[nH]c2cc1F,36,491.47,3.85,3.75,95.32,2,3,4,4,0.192,0.454,6.8,2.75,0,0,None,10:S
+9MGL,GSK3326595,A1BLM,SAM-cooperative,Peripheral,CC(=O)N1CCC(Nc2cc(C(=O)NC[C@H](O)CN3CCc4ccccc4C3)ncn2)CC1,33,452.56,1.05,-0.76,110.69,3,3,7,7,0.5,0.576,9.2,3.22,0,0,None,20:S
+9MGQ,GSK Cpd 47,A1BLG,SAM-cooperative,Discovery,O=C(NC[C@@H](O)[C@@H]1Cc2ccccc2CN1)c1ccnc(NC2CCC2)c1,27,366.47,1.85,0.04,86.28,4,4,5,6,0.429,0.627,9.2,4.35,0,0,None,7:S;10:R

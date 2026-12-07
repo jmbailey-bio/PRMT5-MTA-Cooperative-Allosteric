@@ -1,0 +1,115 @@
+{
+  "quarters": [
+    "2024Q4",
+    "2025Q1",
+    "2025Q2",
+    "2025Q3",
+    "2025Q4",
+    "2026Q1",
+    "2026Q2",
+    "2026Q3"
+  ],
+  "total_raw_demo_rows": 3269380,
+  "unique_caseids_before_deletion": 2893356,
+  "fda_deleted_list_total": 40657,
+  "fda_deleted_cases_present_in_window": 12062,
+  "total_deduplicated_cases": 2881294,
+  "quarter_demo_counts": {
+    "2024Q4": 410849,
+    "2025Q1": 400514,
+    "2025Q2": 393130,
+    "2025Q3": 438512,
+    "2025Q4": 385288,
+    "2026Q1": 397224,
+    "2026Q2": 422459,
+    "2026Q3": 421404
+  },
+  "role_filter": "Primary Suspect (PS) only; unique caseid retaining highest primaryid",
+  "stratum_definitions": {
+    "All Indications": "All unique PS reports regardless of indication.",
+    "CNS_Tumor": "PS reports carrying a CNS/brain tumor indication PT (glioma, glioblastoma, astrocytoma, oligodendroglioma, gliosarcoma, brain neoplasm/cancer, CNS neoplasm, medulloblastoma, ependymoma, DIPG, GBM).",
+    "Strict_Glioma_Only": "PS reports whose exact PS drug_seq matches indi_drug_seq for glioma, glioblastoma, astrocytoma, oligodendroglioma, or gliosarcoma."
+  },
+  "cohort_counts": {
+    "TAZEMETOSTAT": {
+      "all_ps_cases": 385,
+      "cns_tumor_ps_cases": 17,
+      "cns_tumor_share_pct": 4.4,
+      "strict_glioma_ps_cases": 0,
+      "strict_glioma_share_pct": 0.0
+    },
+    "VORASIDENIB": {
+      "all_ps_cases": 579,
+      "cns_tumor_ps_cases": 480,
+      "cns_tumor_share_pct": 82.9,
+      "strict_glioma_ps_cases": 233,
+      "strict_glioma_share_pct": 40.2
+    },
+    "IVOSIDENIB": {
+      "all_ps_cases": 510,
+      "cns_tumor_ps_cases": 67,
+      "cns_tumor_share_pct": 13.1,
+      "strict_glioma_ps_cases": 27,
+      "strict_glioma_share_pct": 5.3
+    },
+    "VORASIDENIB+IVOSIDENIB": {
+      "all_ps_cases": 1089,
+      "cns_tumor_ps_cases": 547,
+      "cns_tumor_share_pct": 50.2,
+      "strict_glioma_ps_cases": 260,
+      "strict_glioma_share_pct": 23.9
+    },
+    "TEMOZOLOMIDE": {
+      "all_ps_cases": 1789,
+      "cns_tumor_ps_cases": 997,
+      "cns_tumor_share_pct": 55.7,
+      "strict_glioma_ps_cases": 688,
+      "strict_glioma_share_pct": 38.5
+    }
+  },
+  "quarterly_ps_case_trends": {
+    "TAZEMETOSTAT": {
+      "2024Q4": 60,
+      "2025Q1": 48,
+      "2025Q2": 37,
+      "2025Q3": 64,
+      "2025Q4": 59,
+      "2026Q1": 86,
+      "2026Q2": 21,
+      "2026Q3": 10
+    },
+    "VORASIDENIB": {
+      "2024Q4": 23,
+      "2025Q1": 63,
+      "2025Q2": 65,
+      "2025Q3": 79,
+      "2025Q4": 77,
+      "2026Q1": 106,
+      "2026Q2": 81,
+      "2026Q3": 85
+    },
+    "IVOSIDENIB": {
+      "2024Q4": 28,
+      "2025Q1": 37,
+      "2025Q2": 55,
+      "2025Q3": 51,
+      "2025Q4": 60,
+      "2026Q1": 79,
+      "2026Q2": 105,
+      "2026Q3": 95
+    },
+    "TEMOZOLOMIDE": {
+      "2024Q4": 268,
+      "2025Q1": 293,
+      "2025Q2": 259,
+      "2025Q3": 217,
+      "2025Q4": 209,
+      "2026Q1": 175,
+      "2026Q2": 168,
+      "2026Q3": 200
+    }
+  },
+  "n_statistical_tests": 56,
+  "n_fdr_significant_q_lt_005": 45,
+  "epistemological_note": "FAERS ROR quantifies relative spontaneous reporting odds across submitted reports without patient-exposure denominators; it cannot estimate true clinical incidence or prove causal risk and remains vulnerable to indication confounding, specialty-hub reporting asymmetry, concomitant cytotoxic/steroid therapy, and post-launch Weber notoriety trends."
+}

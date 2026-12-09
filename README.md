@@ -3,7 +3,7 @@
 Not yet passed internal AI review.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24941980.svg)](https://doi.org/10.5281/zenodo.24941980)
-[![Verified Reproducible](https://github.com/jmbailey-bio/PRMT5-MTA-Cooperative-Allosteric/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PRMT5-MTA-Cooperative-Allosteric/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/PRMT5-MTA-Cooperative-Allosteric/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PRMT5-MTA-Cooperative-Allosteric/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Author:** Jacob M. Bailey (Independent Researcher; ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
@@ -12,7 +12,7 @@ Not yet passed internal AI review.
 
 ## Overview
 
-This repository contains the complete reproducible codebase, empirical CSV/JSON datasets, 300-DPI publication figures, and typeset preprint ([PRMT5_MTA_Cooperative_Allosteric_Preprint.pdf](PRMT5_MTA_Cooperative_Allosteric_Preprint.pdf)) examining the structural, genetic, clinical, pharmacovigilance, and medicinal chemistry determinants of MTA-cooperative PRMT5 inhibition in *MTAP*-deleted cancers and glioblastoma.
+This repository contains the complete codebase, empirical CSV/JSON datasets, 300-DPI publication figures, and typeset preprint ([PRMT5_MTA_Cooperative_Allosteric_Preprint.pdf](PRMT5_MTA_Cooperative_Allosteric_Preprint.pdf)) examining the structural, genetic, clinical, pharmacovigilance, and medicinal chemistry determinants of MTA-cooperative PRMT5 inhibition in *MTAP*-deleted cancers and glioblastoma.
 
 ## Key Quantitative Findings
 
